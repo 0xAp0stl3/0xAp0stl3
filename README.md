@@ -29,7 +29,7 @@
 - **Langages** : C, C++, Python, PHP, VB.NET, JavaScript, SQL, Bash
 - **Sécurité** : Kali Linux, Nmap, Burp Suite, Metasploit
 - **Réseau & systèmes** : TCP/IP, Linux, Docker, Git
-- 
+
 ### Contact
 
 📧 apostlepro1@gmail.com

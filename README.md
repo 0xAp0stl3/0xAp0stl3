@@ -8,7 +8,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/École_42-Perpignan-000000?style=flat-square" alt="École 42 Perpignan">
   <img src="https://img.shields.io/badge/eJPT-en_préparation-0F3A40?style=flat-square" alt="eJPT en préparation">
-  <img src="https://img.shields.io/badge/HTB_CPTS-en_cours-9FEF00?style=flat-square&labelColor=111927" alt="HTB CPTS en cours">
 </p>
 
 ---
